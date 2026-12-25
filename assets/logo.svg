@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="52%" stop-color="#05070c" stop-opacity="1"/>
+      <stop offset="68%" stop-color="#f2a24c" stop-opacity="0.95"/>
+      <stop offset="82%" stop-color="#6ed2ff" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#06090f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="disk" x1="8%" y1="62%" x2="92%" y2="38%">
+      <stop offset="0%" stop-color="#6ed2ff" stop-opacity="0.1"/>
+      <stop offset="28%" stop-color="#9ee4ff" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#fff0d4" stop-opacity="1"/>
+      <stop offset="78%" stop-color="#f29b38" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#d96b1f" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="20%" y1="20%" x2="85%" y2="85%">
+      <stop offset="0%" stop-color="#bfeaff"/>
+      <stop offset="50%" stop-color="#ffd99e"/>
+      <stop offset="100%" stop-color="#f28c28"/>
+    </linearGradient>
+  </defs>
+  <!-- Background badge disc with ~10% margin -->
+  <circle cx="64" cy="64" r="52" fill="#070b14" stroke="#f2a24c" stroke-opacity="0.35" stroke-width="1.5"/>
+  <!-- Gravitational halo -->
+  <circle cx="64" cy="64" r="42" fill="url(#halo)"/>
+  <!-- Upper & lower photon ring -->
+  <circle cx="64" cy="64" r="24" fill="#04060a" stroke="url(#rim)" stroke-width="2.4"/>
+  <!-- Tilted relativistic accretion disk -->
+  <g transform="rotate(-11 64 64)">
+    <ellipse cx="64" cy="66" rx="46" ry="7.5" fill="none" stroke="url(#disk)" stroke-width="4.2" opacity="0.92"/>
+    <ellipse cx="64" cy="66" rx="44" ry="4.5" fill="none" stroke="#fff6e6" stroke-width="1.4" opacity="0.85"/>
+  </g>
+  <!-- Subtle starlight dots -->
+  <circle cx="32" cy="34" r="1.4" fill="#bfeaff" opacity="0.9"/>
+  <circle cx="96" cy="36" r="1.1" fill="#ffd99e" opacity="0.8"/>
+  <circle cx="36" cy="92" r="1.8" fill="#6ed2ff" opacity="0.95"/>
+</svg>

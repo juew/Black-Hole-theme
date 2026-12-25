@@ -1,0 +1,10 @@
+{
+  "name": "event-horizon-theme",
+  "displayName": "Event Horizon",
+  "description": "Animated black hole accretion disk & starship dark theme with molten gold and ion-cyan accents.",
+  "version": "1.0.0",
+  "author": "juew",
+  "homepage": "https://github.com/juew/Black-Hole-theme",
+  "repository": "https://github.com/juew/Black-Hole-theme",
+  "logo": "assets/logo.svg"
+}
