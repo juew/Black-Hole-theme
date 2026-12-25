@@ -11,7 +11,7 @@
 
 <br />
 
-<img src="docs/preview.jpg" alt="Event Horizon Theme Preview" width="860" />
+<img src="assets/photon-ring.svg" alt="Event Horizon Animated SVG Preview" width="860" />
 
 </div>
 
@@ -78,8 +78,6 @@ event-horizon-theme/
 ├── assets/
 │   ├── logo.svg                # 插件矢量图标
 │   └── photon-ring.svg         # 原生动画黑洞光子环壁纸 (481 KiB)
-└── docs/
-    └── preview.jpg             # README 预览图
 ```
 
 ---
@@ -145,6 +143,4 @@ event-horizon-theme/
 ├── assets/
 │   ├── logo.svg                # Plugin vector icon
 │   └── photon-ring.svg         # Animated SVG photon-ring wallpaper (481 KiB)
-└── docs/
-    └── preview.jpg             # Static preview banner for GitHub README
 ```
