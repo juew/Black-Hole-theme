@@ -11,7 +11,7 @@
 
 <br />
 
-<img src="assets/photon-ring.svg" alt="Event Horizon Animated SVG Preview" width="860" />
+<img src="assets/photon-ring-full.webp" alt="Event Horizon Full-Disk Animated Preview" width="860" />
 
 </div>
 
@@ -21,7 +21,7 @@
 
 ### 主题特性
 
-- **原生 SVG 丝滑动态壁纸（`481 KiB`，≤ 512 KiB 安全上限）**：基于 [`assets/photon-ring.svg`](assets/photon-ring.svg) 驱动，零脚本、无外部依赖，由浏览器原生 SVG 动画以 60/120 fps 流畅渲染——黑洞前后方等离子体反向流动、三层引力透镜光子环旋转，每 16 秒无缝循环。
+- **全盘开普勒流动物理解算动态壁纸（`1280×720` · `30 fps` · `3.41 MiB`，≤ 4 MiB 上限）**：由 WebGL2 相对论测地线着色器烘焙为无缝循环动态 WebP（[`assets/photon-ring-full.webp`](assets/photon-ring-full.webp)），完整还原前后盘 $R^{-3/2}$ 开普勒差速旋转、引力透镜光子环包裹流光、星海微闪与飞船蓝焰脉动；零脚本依赖，在 Antigravity 客户端与 GitHub README 中均可原生流畅播放。
 - **首页沉浸 + 对话防干扰双层调校**：
   - **Home 首页**（`opacity: 0.98`）：全视觉呈现黑洞吸积盘与引力环动效。
   - **Chat 对话页**（`opacity: 0.24`）：低透明度微动背景，兼顾深空氛围与长文本、代码块的阅读清晰度。
@@ -77,7 +77,7 @@ event-horizon-theme/
 │   └── event-horizon.json      # 暗色配色、语法高亮与壁纸配置
 ├── assets/
 │   ├── logo.svg                # 插件矢量图标
-│   └── photon-ring.svg         # 原生动画黑洞光子环壁纸 (481 KiB)
+│   └── photon-ring-full.webp   # 全盘流动 30 fps 动态黑洞壁纸 (3.41 MiB)
 ```
 
 ---
@@ -86,7 +86,7 @@ event-horizon-theme/
 
 ### Features
 
-- **Native Animated SVG Wallpaper (`481 KiB`, within the 512 KiB theme limit)**: Powered by [`assets/photon-ring.svg`](assets/photon-ring.svg) with zero scripts and zero external subresources. Runs natively at 60/120 fps in browser secure image mode with counter-flowing foreground/background accretion plasma and triple rotating gravitational-lensing rings on a seamless 16-second loop.
+- **Full-Disk Relativistic Animated Wallpaper (`1280×720` · `30 fps` · `3.41 MiB`, within the 4 MiB theme limit)**: Baked directly from a WebGL2 geodesic shader into a seamless animated WebP ([`assets/photon-ring-full.webp`](assets/photon-ring-full.webp)), featuring $R^{-3/2}$ Keplerian foreground/background plasma flow, gravitational-lensing photon-ring sweep, starfield parallax, and pulsing starship ion thrusters—zero scripts required, playing natively in both Antigravity and GitHub README.
 - **Balanced Home & Chat Surfaces**:
   - **Home** (`opacity: 0.98`): Full-presence animated black hole backdrop.
   - **Chat** (`opacity: 0.24`): Subtle ambient motion tuned to keep prose, tool rows, and code blocks crisp and legible.
@@ -142,5 +142,5 @@ event-horizon-theme/
 │   └── event-horizon.json      # Dark palette, Prism syntax, and wallpaper config
 ├── assets/
 │   ├── logo.svg                # Plugin vector icon
-│   └── photon-ring.svg         # Animated SVG photon-ring wallpaper (481 KiB)
+│   └── photon-ring-full.webp   # Full-disk 30 fps animated WebP wallpaper (3.41 MiB)
 ```

@@ -44,12 +44,12 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/photon-ring.svg",
+      "src": "assets/photon-ring-full.webp",
       "rendering": "auto",
       "opacity": 0.98
     },
     "chat": {
-      "src": "assets/photon-ring.svg",
+      "src": "assets/photon-ring-full.webp",
       "rendering": "auto",
       "opacity": 0.24
     }
